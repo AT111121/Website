@@ -21,7 +21,7 @@ That silence is the problem. A calendar is very good at answering _when_. It has
 
 ## Why do content calendars fail?
 
-A calendar rewards the visible thing: did we post today. Dates create obligations, and obligations create filler. Monday market wrap, Wednesday tip, Friday quiz. The slots get filled whether or not there is anything worth saying.
+A calendar rewards the visible thing: did we post today? Dates create obligations, and obligations create filler. Monday market wrap, Wednesday tip, Friday quiz. The slots get filled whether or not there is anything worth saying.
 
 Look at Budget day in Indian broking and wealth. Every app, every AMC and every finfluencer publishes the same slab-change explainer within the same six hours. All of them hit their calendar. Almost none of them are still getting read a month later.
 
