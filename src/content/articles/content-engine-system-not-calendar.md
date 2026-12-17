@@ -5,7 +5,7 @@ category: Content
 pubDate: 2026-12-18
 author: Ankur Tripathi
 readTime: 8 min
-cover: /images/01-cover-field-content-engine.png
+cover: /images/01-cover-field-content-engine-v2.png
 draft: false
 ---
 
