@@ -114,4 +114,4 @@ Keep the calendar. Use it to schedule what the engine produces, not to decide wh
 
 ***
 
-If your content team ships on time and still can't point to pipeline, that's the conversation I like having. [Let's talk](https://claude.ai/chat/176afd90-9df4-3af8-b5a6-8e6ec0901e26#contact).
+If your content team ships on time and still can't point to pipeline, that's the conversation I like having. [Let's talk](https://ankurtripathi.net/#contact).
